@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:29:28.627363",
+  "updatedAt": "2026-12-16T19:33:24.614049",
   "rows": [
     {
       "id": "2383",
@@ -12,9 +12,9 @@
     },
     {
       "id": "6488",
-      "close": 0.0,
-      "volumeShares": 0.0,
-      "change": 0.0,
+      "close": 512.0,
+      "volumeShares": 8119583.0,
+      "change": 39.0,
       "per": 0.0,
       "pbr": 0.0,
       "dividendYield": 0.0
@@ -84,9 +84,9 @@
     },
     {
       "id": "5536",
-      "close": 0.0,
-      "volumeShares": 0.0,
-      "change": 0.0,
+      "close": 660.0,
+      "volumeShares": 1022839.0,
+      "change": 26.0,
       "per": 0.0,
       "pbr": 0.0,
       "dividendYield": 0.0
@@ -183,9 +183,9 @@
     },
     {
       "id": "5347",
-      "close": 0.0,
-      "volumeShares": 0.0,
-      "change": 0.0,
+      "close": 111.5,
+      "volumeShares": 10179222.0,
+      "change": 5.5,
       "per": 0.0,
       "pbr": 0.0,
       "dividendYield": 0.0
@@ -219,18 +219,18 @@
     },
     {
       "id": "6510",
-      "close": 0.0,
-      "volumeShares": 0.0,
-      "change": 0.0,
+      "close": 2110.0,
+      "volumeShares": 929506.0,
+      "change": 70.0,
       "per": 0.0,
       "pbr": 0.0,
       "dividendYield": 0.0
     },
     {
       "id": "6217",
-      "close": 0.0,
-      "volumeShares": 0.0,
-      "change": 0.0,
+      "close": 83.3,
+      "volumeShares": 3136993.0,
+      "change": 1.4,
       "per": 0.0,
       "pbr": 0.0,
       "dividendYield": 0.0
@@ -255,9 +255,9 @@
     },
     {
       "id": "8299",
-      "close": 0.0,
-      "volumeShares": 0.0,
-      "change": 0.0,
+      "close": 1560.0,
+      "volumeShares": 4926572.0,
+      "change": 140.0,
       "per": 0.0,
       "pbr": 0.0,
       "dividendYield": 0.0
@@ -318,9 +318,9 @@
     },
     {
       "id": "6435",
-      "close": 0.0,
-      "volumeShares": 0.0,
-      "change": 0.0,
+      "close": 165.5,
+      "volumeShares": 235129.0,
+      "change": 10.0,
       "per": 0.0,
       "pbr": 0.0,
       "dividendYield": 0.0
@@ -336,9 +336,9 @@
     },
     {
       "id": "3317",
-      "close": 0.0,
-      "volumeShares": 0.0,
-      "change": 0.0,
+      "close": 39.45,
+      "volumeShares": 577737.0,
+      "change": 2.45,
       "per": 0.0,
       "pbr": 0.0,
       "dividendYield": 0.0
@@ -390,9 +390,9 @@
     },
     {
       "id": "3324",
-      "close": 0.0,
-      "volumeShares": 0.0,
-      "change": 0.0,
+      "close": 785.0,
+      "volumeShares": 7816357.0,
+      "change": 20.0,
       "per": 0.0,
       "pbr": 0.0,
       "dividendYield": 0.0
@@ -471,36 +471,36 @@
     },
     {
       "id": "3081",
-      "close": 0.0,
-      "volumeShares": 0.0,
-      "change": 0.0,
+      "close": 1420.0,
+      "volumeShares": 7367226.0,
+      "change": 55.0,
       "per": 0.0,
       "pbr": 0.0,
       "dividendYield": 0.0
     },
     {
       "id": "3363",
-      "close": 0.0,
-      "volumeShares": 0.0,
-      "change": 0.0,
+      "close": 224.5,
+      "volumeShares": 3063696.0,
+      "change": 10.0,
       "per": 0.0,
       "pbr": 0.0,
       "dividendYield": 0.0
     },
     {
       "id": "3163",
-      "close": 0.0,
-      "volumeShares": 0.0,
-      "change": 0.0,
+      "close": 321.0,
+      "volumeShares": 4207652.0,
+      "change": 0.5,
       "per": 0.0,
       "pbr": 0.0,
       "dividendYield": 0.0
     },
     {
       "id": "4979",
-      "close": 0.0,
-      "volumeShares": 0.0,
-      "change": 0.0,
+      "close": 240.5,
+      "volumeShares": 9666925.0,
+      "change": -0.5,
       "per": 0.0,
       "pbr": 0.0,
       "dividendYield": 0.0
